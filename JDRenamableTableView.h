@@ -5,6 +5,7 @@
 //
 //
 
+#import <UIKit/UIKit.h>
 #import <TPKeyboardAvoiding/TPKeyboardAvoidingTableView.h>
 
 @interface JDRenamableTableView : TPKeyboardAvoidingTableView <UITableViewDelegate>

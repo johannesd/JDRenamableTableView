@@ -1,0 +1,4 @@
+module TPKeyboardAvoiding {
+    umbrella "TPKeyboardAvoiding"
+    export *
+}

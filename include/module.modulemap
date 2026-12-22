@@ -1,0 +1,4 @@
+module JDRenamableTableView {
+    umbrella "JDRenamableTableView"
+    export *
+}
